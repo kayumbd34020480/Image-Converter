@@ -1,0 +1,5 @@
+{
+  "name": "Image Format Converter",
+  "description": "A simple and beautiful web application to convert images between popular formats like JPEG, PNG, and WEBP. Upload your image, select the target format, and download the result instantly.",
+  "requestFramePermissions": []
+}
